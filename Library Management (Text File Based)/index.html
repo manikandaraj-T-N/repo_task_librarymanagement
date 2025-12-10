@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Library Management</h2>
+
+        <div class="form-box">
+            <input type="text" id="title" placeholder="Book Title">
+            <input type="text" id="author" placeholder="Author Name">
+            <button onclick="addBook()">Add Book</button>
+        </div>
+
+        <div class="actions">
+            <input type="text" id="search" placeholder="Search books..." onkeyup="renderBooks()">
+        </div>
+
+        <h3>Available Books</h3>
+        <ul id="availableList"></ul>
+
+        <h3>Borrowed Books</h3>
+        <ul id="borrowedList"></ul>
+
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
